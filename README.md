@@ -14,7 +14,7 @@
 | --- | --- | --- | --- |
 | 2026.04 ~ 2026.11 | [제로 트러스트 IoT 보안 서버](https://github.com/hanium-iot-security/iot-edge-zero-trust) | 팀장, 서버 운영과 방화벽 | **한이음 드림업 장려상** |
 | 2026.04 ~ 2026.10 | [키즈카페 안전 모니터링](https://github.com/kidcafe-safety-ai/kidcafe-safety-monitoring) | FastAPI 서버, Docker 배포, DB 백업 | **한이음 드림업 장려상** |
-| 2025.12 ~ 2026.01 | KnockKnock (빈칸 퀴즈 학습 노트) | 노트 API, S3 이미지 업로드 | |
+| 2025.12 ~ 2026.01 | [KnockKnock](https://github.com/202178038/knockknock-server) (빈칸 퀴즈 학습 노트) | 노트 API, S3 이미지 업로드 | |
 | 2025년 2학기 | Burst Shield (수강신청 부하 분산 설계안) | 부하 분산 담당 | **교내 창업아이디어 경진대회 대상** |
 | 2025.07 ~ 2025.08 | 모두잇 (자기계발 루틴 앱) | Docker 빌드, Cloudtype 배포 | |
 | 2025.02 ~ 2025.04 | 용인대 스포츠·웰니스연구센터 홈페이지 | Vue 화면 개발 | |
