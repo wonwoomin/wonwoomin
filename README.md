@@ -28,4 +28,6 @@
 
 ### 자격증
 
+<a href="https://www.credly.com/badges/f4435274-7c1e-48f2-b586-c5bd9a40163a/public_url"><img src="https://images.credly.com/size/220x220/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="90" alt="AWS Certified Solutions Architect - Associate"></a>
+
 AWS Certified Solutions Architect - Associate, 네트워크관리사 2급, 리눅스마스터 2급, 정보처리기사
