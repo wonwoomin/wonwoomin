@@ -12,10 +12,10 @@
 | --- | --- | --- | --- |
 | 2026.04 ~ 2026.11 | [제로 트러스트 IoT 보안 서버](https://github.com/hanium-iot-security/iot-edge-zero-trust) (한이음 드림업) | 팀장, 서버 운영과 방화벽 | **장&#8288;려&#8288;상** |
 | 2026.04 ~ 2026.10 | [키즈카페 안전 모니터링](https://github.com/kidcafe-safety-ai/kidcafe-safety-monitoring) (한이음 드림업) | FastAPI 서버, Docker 배포, DB 백업 | **장&#8288;려&#8288;상** |
-| 2025.12 ~ 2026.01 | [KnockKnock](https://github.com/202178038/knockknock-server) 빈칸 퀴즈 학습 노트 (AI Service Lab 동아리) | 노트 API, S3 이미지 업로드 | |
+| 2025.12 ~ 2026.01 | [KnockKnock](https://github.com/wonwoomin/knockknock-server) 빈칸 퀴즈 학습 노트 (AI Service Lab 동아리) | 노트 API, S3 이미지 업로드 | |
 | 2025년 2학기 | Burst Shield 수강신청 부하 분산 설계안 (교내 창업아이디어 경진대회) | 부하 분산 담당 | **대상** |
-| 2025.07 ~ 2025.08 | [모두잇](https://github.com/202178038/modoit-server) 자기계발 루틴 앱 (AI Service Lab 동아리) | Docker 빌드, Cloudtype 배포 | |
-| 2025.02 ~ 2025.04 | [용인대 스포츠·웰니스연구센터 홈페이지](https://github.com/202178038/wellness-center-web) (AI Service Lab 동아리) | Vue 화면 개발 | |
+| 2025.07 ~ 2025.08 | [모두잇](https://github.com/wonwoomin/modoit-server) 자기계발 루틴 앱 (AI Service Lab 동아리) | Docker 빌드, Cloudtype 배포 | |
+| 2025.02 ~ 2025.04 | [용인대 스포츠·웰니스연구센터 홈페이지](https://github.com/wonwoomin/wellness-center-web) (AI Service Lab 동아리) | Vue 화면 개발 | |
 
 ### IoT 보안 서버에서 한 일
 
